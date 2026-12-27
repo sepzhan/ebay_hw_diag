@@ -1,0 +1,18 @@
+BreakfixShark~Diagnostics autorun kicked off~48
+IndexShark~Index built and deployed~12
+TicketsShark~Ticket Index reloaded and deployed~12
+WarmCacheAuditShark~start cms cleanup ip check~3
+PatchingShark~PatchingSharkJob2 completed~2
+MAFShark~MAFSharkJob completed~1
+GenericPatchingShark~GenericPatchingSharkJob completed~1
+PowerManagementShark~PowerManagementSharkJob completed~2
+DeleteTechrefreshHVShark~DeleteTechrefreshHVShark fired~24
+TechrefreshUnbootstrapShark~TechrefreshUnbootstrapShark completed~8
+HeatMapSensorMetricsCheckShark~sensor collector succeed to migrate faulty alerts~48
+HeatMapSelMetricsCheckShark~heatmap - sel metric check job done~48
+HeatMapLomMetricsCheckShark~heatmap - lom metric check job done~24
+HeatMapAlertsHandleShark~heatmap - alerts handler shark done~24
+VendorDoneShark~flipstatusend take~12
+Sign in~_REPARO_ADMIN grepall logged in succeed~1
+LoopingRAJStopShark~cms cleanup ip check take~12
+TessInfoDBRefreshShark~TessInfoDBRefreshSharkJob Done~24
